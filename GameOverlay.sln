@@ -51,6 +51,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PickupHelper", "Plugins\Pic
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ClickableTransparentOverlay", "ThirdParty\ClickableTransparentOverlay\ClickableTransparentOverlay.csproj", "{8B2EB19C-227A-4E91-83C0-F7756F8EEEDB}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Atlas", "Plugins\Atlas\Atlas.csproj", "{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -253,6 +255,18 @@ Global
 		{8B2EB19C-227A-4E91-83C0-F7756F8EEEDB}.Release|x64.Build.0 = Release|Any CPU
 		{8B2EB19C-227A-4E91-83C0-F7756F8EEEDB}.Release|x86.ActiveCfg = Release|Any CPU
 		{8B2EB19C-227A-4E91-83C0-F7756F8EEEDB}.Release|x86.Build.0 = Release|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Debug|x64.Build.0 = Debug|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Debug|x86.Build.0 = Debug|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Release|x64.ActiveCfg = Release|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Release|x64.Build.0 = Release|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Release|x86.ActiveCfg = Release|Any CPU
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -270,6 +284,7 @@ Global
 		{BB8B5C34-85D7-44B7-9249-37CDBEB724BA} = {9FA3D6BD-1EC1-3BA5-80CB-CE02773A58D5}
 		{A08C37B9-EA07-4F26-B84F-6785C929FCA3} = {9FA3D6BD-1EC1-3BA5-80CB-CE02773A58D5}
 		{A977E0C2-4216-4411-966C-74CB24F8C2B1} = {9FA3D6BD-1EC1-3BA5-80CB-CE02773A58D5}
+		{CBE93B86-E2D7-4E19-A22D-F8CFC7D89A24} = {9FA3D6BD-1EC1-3BA5-80CB-CE02773A58D5}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {6CB26318-014D-4959-8116-07FD055D941A}
