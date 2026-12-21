@@ -36,8 +36,13 @@ publish:
 release:
 	$(PODMAN_RUN) dotnet build $(SLN) -c Release
 
+VERSION ?= $(shell date +v%Y.%m.%d.%H%M)
+
 zip:
-	cd GameHelper/bin/Release/net10.0-windows/win-x64 && python3 -m zipfile -c "$(CURDIR)/GH2_$$(date +%Y%m%d%H%M).zip" .
+	@TS=$$(date +%Y%m%d%H%M); \
+	echo "$(VERSION)" > GameHelper/bin/Release/net10.0-windows/win-x64/version.txt; \
+	echo "Packaging GameHelper version $(VERSION) (GH2_$$TS.zip)..."; \
+	cd GameHelper/bin/Release/net10.0-windows/win-x64 && python3 -m zipfile -c "$(CURDIR)/GH2_$$TS.zip" .
 
 update:
 	git fetch upstream && git rebase upstream/main
