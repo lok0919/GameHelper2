@@ -45,7 +45,11 @@ zip:
 	cd GameHelper/bin/Release/net10.0-windows/win-x64 && python3 -m zipfile -c "$(CURDIR)/GH2_$$TS.zip" .
 
 update:
-	git fetch upstream && git rebase upstream/main
+	git fetch upstream; \
+	git rebase upstream/main;\
+	git submodule update --recursive --remote; \
+	git submodule foreach git checkout main; \
+	git submodule foreach git pull origin main
 
 ship:
 	rm -f *.zip && make release && make zip && mv *.zip /home/sam/Works/linux-files-server/storage
@@ -60,4 +64,3 @@ add-plugin:
 	git submodule add --force "$(REPO)" "Plugins/$$NAME"; \
 	echo "Adding project Plugins/$$NAME/$$NAME.csproj to $(SLN)..."; \
 	$(PODMAN_RUN) dotnet sln $(SLN) add "Plugins/$$NAME/$$NAME.csproj" --solution-folder Plugins
-
